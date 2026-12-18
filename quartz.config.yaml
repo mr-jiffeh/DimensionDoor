@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: The Dimension Door
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -222,8 +222,8 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        GitHub: https://github.com/mr-jiffeh
+        Discord Community: The Great Outdoors
     layout:
       position: footer
       priority: 50
