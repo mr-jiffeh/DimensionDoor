@@ -36,5 +36,5 @@ show starred files
 
 ### Session 1
 
-TEST TEST TEST!
+And so it began!
 
